@@ -1,0 +1,2563 @@
+{
+  "nodes": [
+    {
+      "id": "投资品种",
+      "name": "投资品种",
+      "node_type": "category",
+      "attributes": {
+        "description": "各类可投资的金融产品"
+      }
+    },
+    {
+      "id": "基金类型",
+      "name": "基金类型",
+      "node_type": "category",
+      "attributes": {
+        "description": "基金的各种分类"
+      }
+    },
+    {
+      "id": "储蓄工具",
+      "name": "储蓄工具",
+      "node_type": "category",
+      "attributes": {
+        "description": "低风险储蓄类产品"
+      }
+    },
+    {
+      "id": "财务指标",
+      "name": "财务指标",
+      "node_type": "category",
+      "attributes": {
+        "description": "衡量企业财务状况的指标"
+      }
+    },
+    {
+      "id": "银行类型",
+      "name": "银行类型",
+      "node_type": "category",
+      "attributes": {
+        "description": "不同类型的银行机构"
+      }
+    },
+    {
+      "id": "保险类型",
+      "name": "保险类型",
+      "node_type": "category",
+      "attributes": {
+        "description": "各类保险产品"
+      }
+    },
+    {
+      "id": "货币政策工具",
+      "name": "货币政策工具",
+      "node_type": "category",
+      "attributes": {
+        "description": "央行调控经济的手段"
+      }
+    },
+    {
+      "id": "经济现象",
+      "name": "经济现象",
+      "node_type": "category",
+      "attributes": {
+        "description": "宏观经济中的现象"
+      }
+    },
+    {
+      "id": "市场状态",
+      "name": "市场状态",
+      "node_type": "category",
+      "attributes": {
+        "description": "证券市场的不同状态"
+      }
+    },
+    {
+      "id": "交易方式",
+      "name": "交易方式",
+      "node_type": "category",
+      "attributes": {
+        "description": "证券交易的不同方式"
+      }
+    },
+    {
+      "id": "证券市场",
+      "name": "证券市场",
+      "node_type": "category",
+      "attributes": {
+        "description": "不同的证券交易市场"
+      }
+    },
+    {
+      "id": "风险类型",
+      "name": "风险类型",
+      "node_type": "category",
+      "attributes": {
+        "description": "投资中面临的各类风险"
+      }
+    },
+    {
+      "id": "收益类型",
+      "name": "收益类型",
+      "node_type": "category",
+      "attributes": {
+        "description": "投资收益的不同形式"
+      }
+    },
+    {
+      "id": "股票",
+      "name": "股票",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "股份公司发行的所有权凭证",
+        "risk": "高",
+        "liquidity": "高",
+        "threshold": "低"
+      }
+    },
+    {
+      "id": "债券",
+      "name": "债券",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "发行者向投资者承诺按期付息还本的债务凭证",
+        "risk": "中低",
+        "liquidity": "中",
+        "threshold": "中"
+      }
+    },
+    {
+      "id": "基金",
+      "name": "基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "集合投资者资金进行专业化管理的投资工具",
+        "risk": "中",
+        "liquidity": "中高",
+        "threshold": "低"
+      }
+    },
+    {
+      "id": "期货",
+      "name": "期货",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "标准化合约，约定未来某时间按约定价格买卖标的物",
+        "risk": "高",
+        "liquidity": "高",
+        "threshold": "高"
+      }
+    },
+    {
+      "id": "期权",
+      "name": "期权",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "赋予持有人在特定时间以特定价格买卖资产权利的合约",
+        "risk": "高",
+        "liquidity": "中",
+        "threshold": "高"
+      }
+    },
+    {
+      "id": "信托",
+      "name": "信托",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "委托人将财产权委托给受托人管理的法律关系",
+        "risk": "中高",
+        "liquidity": "低",
+        "threshold": "高"
+      }
+    },
+    {
+      "id": "ETF",
+      "name": "ETF",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "交易所交易基金，在交易所上市交易的开放式基金",
+        "risk": "中",
+        "liquidity": "高",
+        "threshold": "低"
+      }
+    },
+    {
+      "id": "股票基金",
+      "name": "股票基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "主要投资于股票市场的基金",
+        "risk": "高",
+        "return_type": "资本增值"
+      }
+    },
+    {
+      "id": "债券基金",
+      "name": "债券基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "主要投资于债券市场的基金",
+        "risk": "低",
+        "return_type": "利息收入"
+      }
+    },
+    {
+      "id": "货币基金",
+      "name": "货币基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "投资于短期货币工具的基金",
+        "risk": "极低",
+        "return_type": "利息收入"
+      }
+    },
+    {
+      "id": "混合基金",
+      "name": "混合基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "同时投资股票和债券的基金",
+        "risk": "中",
+        "return_type": "混合"
+      }
+    },
+    {
+      "id": "指数基金",
+      "name": "指数基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "跟踪特定指数的被动管理基金",
+        "risk": "中",
+        "return_type": "指数收益"
+      }
+    },
+    {
+      "id": "公募基金",
+      "name": "公募基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "面向公众投资者公开募集的基金",
+        "risk": "中",
+        "threshold": "低"
+      }
+    },
+    {
+      "id": "私募基金",
+      "name": "私募基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "面向特定合格投资者非公开募集的基金",
+        "risk": "高",
+        "threshold": "高"
+      }
+    },
+    {
+      "id": "主动基金",
+      "name": "主动基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "基金经理主动选股择时的基金",
+        "risk": "中高",
+        "management": "主动"
+      }
+    },
+    {
+      "id": "被动基金",
+      "name": "被动基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "跟踪指数被动投资的基金",
+        "risk": "中",
+        "management": "被动"
+      }
+    },
+    {
+      "id": "对冲基金",
+      "name": "对冲基金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "采用对冲策略追求绝对收益的私募基金",
+        "risk": "高",
+        "threshold": "极高"
+      }
+    },
+    {
+      "id": "活期存款",
+      "name": "活期存款",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "随时存取的银行存款",
+        "risk": "极低",
+        "liquidity": "极高",
+        "return": "极低"
+      }
+    },
+    {
+      "id": "定期存款",
+      "name": "定期存款",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "约定期限和利率的银行存款",
+        "risk": "极低",
+        "liquidity": "低",
+        "return": "低"
+      }
+    },
+    {
+      "id": "大额存单",
+      "name": "大额存单",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "面额较大的银行定期存款凭证",
+        "risk": "极低",
+        "liquidity": "中",
+        "return": "中低"
+      }
+    },
+    {
+      "id": "市盈率",
+      "name": "市盈率",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "股价与每股收益的比率，衡量估值水平",
+        "alias": "PE"
+      }
+    },
+    {
+      "id": "市净率",
+      "name": "市净率",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "股价与每股净资产的比率",
+        "alias": "PB"
+      }
+    },
+    {
+      "id": "ROE",
+      "name": "ROE",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "净利润与股东权益的比率，衡量盈利能力",
+        "alias": "净资产收益率"
+      }
+    },
+    {
+      "id": "ROA",
+      "name": "ROA",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "净利润与总资产的比率",
+        "alias": "总资产收益率"
+      }
+    },
+    {
+      "id": "净利率",
+      "name": "净利率",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "净利润与营业收入的比率"
+      }
+    },
+    {
+      "id": "毛利率",
+      "name": "毛利率",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "毛利与营业收入的比率"
+      }
+    },
+    {
+      "id": "商业银行",
+      "name": "商业银行",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "以营利为目的的金融机构，吸收存款发放贷款"
+      }
+    },
+    {
+      "id": "投资银行",
+      "name": "投资银行",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "从事证券承销、并购顾问等业务的金融机构"
+      }
+    },
+    {
+      "id": "中央银行",
+      "name": "中央银行",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "国家的银行，制定货币政策、监管金融体系"
+      }
+    },
+    {
+      "id": "政策性银行",
+      "name": "政策性银行",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "执行国家产业政策的银行，如国开行"
+      }
+    },
+    {
+      "id": "人寿保险",
+      "name": "人寿保险",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "以人的寿命为保险标的的保险"
+      }
+    },
+    {
+      "id": "财产保险",
+      "name": "财产保险",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "以财产及相关利益为保险标的的保险"
+      }
+    },
+    {
+      "id": "健康保险",
+      "name": "健康保险",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "以被保险人的身体健康为保险标的的保险"
+      }
+    },
+    {
+      "id": "意外保险",
+      "name": "意外保险",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "以意外伤害为保险标的的保险"
+      }
+    },
+    {
+      "id": "降准",
+      "name": "降准",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "降低存款准备金率，释放银行可贷资金",
+        "effect": "宽松"
+      }
+    },
+    {
+      "id": "降息",
+      "name": "降息",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "降低基准利率，降低借贷成本",
+        "effect": "宽松"
+      }
+    },
+    {
+      "id": "加息",
+      "name": "加息",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "提高基准利率，抑制通胀",
+        "effect": "紧缩"
+      }
+    },
+    {
+      "id": "量化宽松",
+      "name": "量化宽松",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "央行通过购买资产向市场注入流动性",
+        "effect": "宽松",
+        "alias": "QE"
+      }
+    },
+    {
+      "id": "缩表",
+      "name": "缩表",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "央行减少资产负债表规模，回收流动性",
+        "effect": "紧缩"
+      }
+    },
+    {
+      "id": "通货膨胀",
+      "name": "通货膨胀",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "物价持续上涨，货币购买力下降的经济现象"
+      }
+    },
+    {
+      "id": "通货紧缩",
+      "name": "通货紧缩",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "物价持续下跌，经济萎缩的现象"
+      }
+    },
+    {
+      "id": "滞胀",
+      "name": "滞胀",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "经济停滞与通货膨胀并存的现象"
+      }
+    },
+    {
+      "id": "牛市",
+      "name": "牛市",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "股票市场持续上涨的状态",
+        "sentiment": "乐观"
+      }
+    },
+    {
+      "id": "熊市",
+      "name": "熊市",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "股票市场持续下跌的状态",
+        "sentiment": "悲观"
+      }
+    },
+    {
+      "id": "震荡市",
+      "name": "震荡市",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "股票市场在一定范围内波动的状态",
+        "sentiment": "犹豫"
+      }
+    },
+    {
+      "id": "融资",
+      "name": "融资",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "借入资金买入证券，看多操作",
+        "direction": "做多"
+      }
+    },
+    {
+      "id": "融券",
+      "name": "融券",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "借入证券卖出，看空操作",
+        "direction": "做空"
+      }
+    },
+    {
+      "id": "做多",
+      "name": "做多",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "买入资产等待升值获利"
+      }
+    },
+    {
+      "id": "做空",
+      "name": "做空",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "借入资产卖出等待贬值后买回获利"
+      }
+    },
+    {
+      "id": "杠杆",
+      "name": "杠杆",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "借入资金放大投资收益和风险的方式"
+      }
+    },
+    {
+      "id": "A股",
+      "name": "A股",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "中国大陆上市的人民币普通股",
+        "currency": "人民币"
+      }
+    },
+    {
+      "id": "港股",
+      "name": "港股",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "在香港交易所上市的股票",
+        "currency": "港币"
+      }
+    },
+    {
+      "id": "美股",
+      "name": "美股",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "在美国交易所上市的股票",
+        "currency": "美元"
+      }
+    },
+    {
+      "id": "B股",
+      "name": "B股",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "中国大陆上市的外币股票",
+        "currency": "外币"
+      }
+    },
+    {
+      "id": "高风险",
+      "name": "高风险",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "中风险",
+      "name": "中风险",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "低风险",
+      "name": "低风险",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "极低风险",
+      "name": "极低风险",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "高流动性",
+      "name": "高流动性",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "中流动性",
+      "name": "中流动性",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "低流动性",
+      "name": "低流动性",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "高门槛",
+      "name": "高门槛",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "中门槛",
+      "name": "中门槛",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "低门槛",
+      "name": "低门槛",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "资本增值",
+      "name": "资本增值",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "利息收入",
+      "name": "利息收入",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "分红收益",
+      "name": "分红收益",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "宽松政策",
+      "name": "宽松政策",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "紧缩政策",
+      "name": "紧缩政策",
+      "node_type": "property",
+      "attributes": {}
+    },
+    {
+      "id": "证券交易所",
+      "name": "证券交易所",
+      "node_type": "concept",
+      "attributes": {}
+    },
+    {
+      "id": "基金公司",
+      "name": "基金公司",
+      "node_type": "concept",
+      "attributes": {}
+    },
+    {
+      "id": "基金经理",
+      "name": "基金经理",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "负责基金投资决策的专业人士"
+      }
+    },
+    {
+      "id": "股息",
+      "name": "股息",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "公司分配给股东的利润"
+      }
+    },
+    {
+      "id": "利率",
+      "name": "利率",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "借贷资金的价格"
+      }
+    },
+    {
+      "id": "收益率",
+      "name": "收益率",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "投资回报与投入资本的比率"
+      }
+    },
+    {
+      "id": "风险管理",
+      "name": "风险管理",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "识别和控制投资风险的过程"
+      }
+    },
+    {
+      "id": "分散投资",
+      "name": "分散投资",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "将资金分散到不同资产以降低风险"
+      }
+    },
+    {
+      "id": "净值",
+      "name": "净值",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "基金每份额的资产净值"
+      }
+    },
+    {
+      "id": "申购赎回",
+      "name": "申购赎回",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "买入和卖出基金份额的操作"
+      }
+    },
+    {
+      "id": "保证金",
+      "name": "保证金",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "期货交易中缴纳的履约保证资金"
+      }
+    },
+    {
+      "id": "合约到期",
+      "name": "合约到期",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "期货合约约定的到期交割日"
+      }
+    },
+    {
+      "id": "行权价",
+      "name": "行权价",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "期权合约约定的买卖价格"
+      }
+    },
+    {
+      "id": "看涨期权",
+      "name": "看涨期权",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "赋予买入标的资产权利的期权"
+      }
+    },
+    {
+      "id": "看跌期权",
+      "name": "看跌期权",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "赋予卖出标的资产权利的期权"
+      }
+    },
+    {
+      "id": "股东",
+      "name": "股东",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "持有公司股份的投资者"
+      }
+    },
+    {
+      "id": "债权人",
+      "name": "债权人",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "持有债券的投资者，享有固定收益权"
+      }
+    },
+    {
+      "id": "信用评级",
+      "name": "信用评级",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "对发行主体偿债能力的评估"
+      }
+    },
+    {
+      "id": "到期收益率",
+      "name": "到期收益率",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "持有债券至到期的年化回报率"
+      }
+    },
+    {
+      "id": "沪深300",
+      "name": "沪深300",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "反映A股市场大中盘股走势的指数"
+      }
+    },
+    {
+      "id": "上证指数",
+      "name": "上证指数",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "上海证券交易所综合股价指数"
+      }
+    },
+    {
+      "id": "涨停板",
+      "name": "涨停板",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "股票当日涨幅达到上限不能再涨"
+      }
+    },
+    {
+      "id": "跌停板",
+      "name": "跌停板",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "股票当日跌幅达到下限不能再跌"
+      }
+    },
+    {
+      "id": "打新",
+      "name": "打新",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "申购新发行的股票或债券"
+      }
+    },
+    {
+      "id": "IPO",
+      "name": "IPO",
+      "node_type": "concept",
+      "attributes": {
+        "definition": "首次公开发行股票"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "股票",
+      "target": "投资品种",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "高风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "资本增值",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "证券交易所",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "债券",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "股息",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "股东",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "上证指数",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "涨停板",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "股票",
+      "target": "IPO",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "债券",
+      "target": "投资品种",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "债券",
+      "target": "中风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "债券",
+      "target": "中流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "债券",
+      "target": "中门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "债券",
+      "target": "利息收入",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "债券",
+      "target": "股票",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "债券",
+      "target": "债权人",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "债券",
+      "target": "信用评级",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "债券",
+      "target": "到期收益率",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "债券",
+      "target": "利率",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "基金",
+      "target": "投资品种",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "基金",
+      "target": "中风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "基金",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "基金",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "基金",
+      "target": "基金公司",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "基金",
+      "target": "基金经理",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "基金",
+      "target": "净值",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "基金",
+      "target": "申购赎回",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "基金",
+      "target": "分散投资",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "基金",
+      "target": "风险管理",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "期货",
+      "target": "投资品种",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "期货",
+      "target": "高风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "期货",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "期货",
+      "target": "高门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "期货",
+      "target": "期权",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "期货",
+      "target": "保证金",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "期货",
+      "target": "合约到期",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "期权",
+      "target": "投资品种",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "期权",
+      "target": "高风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "期权",
+      "target": "中流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "期权",
+      "target": "高门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "期权",
+      "target": "期货",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "期权",
+      "target": "行权价",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "期权",
+      "target": "看涨期权",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "期权",
+      "target": "看跌期权",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "信托",
+      "target": "投资品种",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "信托",
+      "target": "中风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "信托",
+      "target": "低流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "信托",
+      "target": "高门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "ETF",
+      "target": "投资品种",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "ETF",
+      "target": "中风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "ETF",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "ETF",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "ETF",
+      "target": "指数基金",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "ETF",
+      "target": "股票",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "ETF",
+      "target": "证券交易所",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "ETF",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "ETF",
+      "target": "沪深300",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "股票基金",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "股票基金",
+      "target": "高风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "股票基金",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "股票基金",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "股票基金",
+      "target": "资本增值",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "股票基金",
+      "target": "股票",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "股票基金",
+      "target": "债券基金",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "股票基金",
+      "target": "基金",
+      "relation": "IS_A",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "债券基金",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "债券基金",
+      "target": "低风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "债券基金",
+      "target": "中流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "债券基金",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "债券基金",
+      "target": "利息收入",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "债券基金",
+      "target": "债券",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "债券基金",
+      "target": "股票基金",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "债券基金",
+      "target": "基金",
+      "relation": "IS_A",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "货币基金",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "货币基金",
+      "target": "极低风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "货币基金",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "货币基金",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "货币基金",
+      "target": "利息收入",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "货币基金",
+      "target": "活期存款",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "货币基金",
+      "target": "基金",
+      "relation": "IS_A",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "混合基金",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "混合基金",
+      "target": "中风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "混合基金",
+      "target": "中流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "混合基金",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "混合基金",
+      "target": "基金",
+      "relation": "IS_A",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "指数基金",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "指数基金",
+      "target": "中风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "指数基金",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "指数基金",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "指数基金",
+      "target": "ETF",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "指数基金",
+      "target": "基金",
+      "relation": "IS_A",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "指数基金",
+      "target": "沪深300",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "公募基金",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "公募基金",
+      "target": "中风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "公募基金",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "公募基金",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "公募基金",
+      "target": "基金",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "公募基金",
+      "target": "私募基金",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "私募基金",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "私募基金",
+      "target": "高风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "私募基金",
+      "target": "低流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "私募基金",
+      "target": "高门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "私募基金",
+      "target": "资本增值",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "私募基金",
+      "target": "基金",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "私募基金",
+      "target": "对冲基金",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "私募基金",
+      "target": "公募基金",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "主动基金",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "主动基金",
+      "target": "中风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "主动基金",
+      "target": "中流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "主动基金",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "主动基金",
+      "target": "基金",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "主动基金",
+      "target": "被动基金",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "主动基金",
+      "target": "基金经理",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "被动基金",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "被动基金",
+      "target": "中风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "被动基金",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "被动基金",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "被动基金",
+      "target": "指数基金",
+      "relation": "RELATED_TO",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "被动基金",
+      "target": "主动基金",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "对冲基金",
+      "target": "基金类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "对冲基金",
+      "target": "高风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "对冲基金",
+      "target": "低流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "对冲基金",
+      "target": "高门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "活期存款",
+      "target": "储蓄工具",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "活期存款",
+      "target": "极低风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "活期存款",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "活期存款",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "活期存款",
+      "target": "利息收入",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "活期存款",
+      "target": "定期存款",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "定期存款",
+      "target": "储蓄工具",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "定期存款",
+      "target": "极低风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "定期存款",
+      "target": "低流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "定期存款",
+      "target": "低门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "定期存款",
+      "target": "利息收入",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "定期存款",
+      "target": "活期存款",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "大额存单",
+      "target": "储蓄工具",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "大额存单",
+      "target": "极低风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "大额存单",
+      "target": "低流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "大额存单",
+      "target": "中门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "大额存单",
+      "target": "利息收入",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "大额存单",
+      "target": "定期存款",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "市盈率",
+      "target": "财务指标",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "市盈率",
+      "target": "股票",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "市盈率",
+      "target": "市净率",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "市净率",
+      "target": "财务指标",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "市净率",
+      "target": "股票",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "市净率",
+      "target": "市盈率",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "ROE",
+      "target": "财务指标",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "ROE",
+      "target": "股票",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "ROE",
+      "target": "ROA",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "ROA",
+      "target": "财务指标",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "ROA",
+      "target": "ROE",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "净利率",
+      "target": "财务指标",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "毛利率",
+      "target": "财务指标",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "商业银行",
+      "target": "银行类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "商业银行",
+      "target": "投资银行",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "投资银行",
+      "target": "银行类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "投资银行",
+      "target": "商业银行",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "中央银行",
+      "target": "银行类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "政策性银行",
+      "target": "银行类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "人寿保险",
+      "target": "保险类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "财产保险",
+      "target": "保险类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "健康保险",
+      "target": "保险类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "意外保险",
+      "target": "保险类型",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "降准",
+      "target": "货币政策工具",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "降准",
+      "target": "宽松政策",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "降准",
+      "target": "商业银行",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "降准",
+      "target": "降息",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "降息",
+      "target": "货币政策工具",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "降息",
+      "target": "宽松政策",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "降息",
+      "target": "商业银行",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "降息",
+      "target": "降准",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "加息",
+      "target": "货币政策工具",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "加息",
+      "target": "紧缩政策",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "量化宽松",
+      "target": "货币政策工具",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "量化宽松",
+      "target": "宽松政策",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "缩表",
+      "target": "货币政策工具",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "缩表",
+      "target": "紧缩政策",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "通货膨胀",
+      "target": "经济现象",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "通货膨胀",
+      "target": "加息",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "通货膨胀",
+      "target": "通货紧缩",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "通货紧缩",
+      "target": "经济现象",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "通货紧缩",
+      "target": "降息",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "通货紧缩",
+      "target": "通货膨胀",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "滞胀",
+      "target": "经济现象",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "牛市",
+      "target": "市场状态",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "牛市",
+      "target": "做多",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "牛市",
+      "target": "熊市",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "熊市",
+      "target": "市场状态",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "熊市",
+      "target": "做空",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "熊市",
+      "target": "牛市",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "震荡市",
+      "target": "市场状态",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "融资",
+      "target": "交易方式",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "融资",
+      "target": "高风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "融资",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "融资",
+      "target": "高门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "融资",
+      "target": "杠杆",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "融资",
+      "target": "融券",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "融资",
+      "target": "保证金",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "融资",
+      "target": "利率",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "融资",
+      "target": "证券交易所",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "融券",
+      "target": "交易方式",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "融券",
+      "target": "高风险",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "融券",
+      "target": "高流动性",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "融券",
+      "target": "高门槛",
+      "relation": "HAS_PROPERTY",
+      "weight": 0.8,
+      "attributes": {}
+    },
+    {
+      "source": "融券",
+      "target": "做空",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "融券",
+      "target": "融资",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "融券",
+      "target": "保证金",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "做多",
+      "target": "交易方式",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "做多",
+      "target": "做空",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "做空",
+      "target": "交易方式",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "做空",
+      "target": "做多",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "杠杆",
+      "target": "交易方式",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "A股",
+      "target": "证券市场",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "A股",
+      "target": "证券交易所",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "A股",
+      "target": "港股",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "A股",
+      "target": "美股",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "港股",
+      "target": "证券市场",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "港股",
+      "target": "A股",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "美股",
+      "target": "证券市场",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "美股",
+      "target": "A股",
+      "relation": "COMPARED_WITH",
+      "weight": 0.9,
+      "attributes": {}
+    },
+    {
+      "source": "B股",
+      "target": "证券市场",
+      "relation": "IS_A",
+      "weight": 1.0,
+      "attributes": {}
+    },
+    {
+      "source": "利率",
+      "target": "降息",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "利率",
+      "target": "加息",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "利率",
+      "target": "收益率",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "收益率",
+      "target": "风险管理",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "看涨期权",
+      "target": "看跌期权",
+      "relation": "COMPARED_WITH",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "看涨期权",
+      "target": "期权",
+      "relation": "IS_A",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "看跌期权",
+      "target": "看涨期权",
+      "relation": "COMPARED_WITH",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "看跌期权",
+      "target": "期权",
+      "relation": "IS_A",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "涨停板",
+      "target": "跌停板",
+      "relation": "COMPARED_WITH",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "跌停板",
+      "target": "涨停板",
+      "relation": "COMPARED_WITH",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "打新",
+      "target": "IPO",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "打新",
+      "target": "股票",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    },
+    {
+      "source": "IPO",
+      "target": "证券交易所",
+      "relation": "RELATED_TO",
+      "weight": 0.6,
+      "attributes": {}
+    }
+  ]
+}

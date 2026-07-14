@@ -1,0 +1,4 @@
+{
+  "chunking_strategy": "semantic",
+  "retrieval_strategy": "top_k"
+}
